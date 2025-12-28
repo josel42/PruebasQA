@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "generated_by": "k6",
+    "note": "sample-only; ejecutar para generar summary.json real"
+  },
+  "metrics": {
+    "http_req_duration": {
+      "p(95)": 0
+    },
+    "http_req_failed": {
+      "rate": 0
+    }
+  }
+}

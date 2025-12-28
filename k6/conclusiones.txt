@@ -1,0 +1,7 @@
+CONCLUSIONES Y HALLAZGOS
+
+1) La prueba sostuvo ~19.90 TPS durante 1 minuto (1201 iteraciones) con generador de llegadas constante.
+2) p95 de duracion de solicitudes: 381.95 ms, por debajo del umbral de 1.5 s.
+3) Tasa de error: 0.00%, por debajo del umbral de 3%.
+4) El endpoint de login responde con HTTP 201 cuando las credenciales son validas; por eso se valida 200 o 201.
+5) El detalle completo de metricas se encuentra en `reports/summary.json`.
